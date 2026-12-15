@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VIP INJECTOR3.1</string>
+    <string name="version_32" translatable="false">Version 32</string>
+    <string name="version_64" translatable="false">Version 64</string>
+    <string name="day" translatable="false">Day</string>
+    <string name="hours" translatable="false">Hours</string>
+    <string name="minutes" translatable="false">Minutes</string>
+    <string name="second" translatable="false">Second</string>
+    <string name="versionapp" translatable="false">v1.0.0</string>
+    <string name="version" translatable="false">Version :</string>
+    <string name="premium" translatable="false">Premium</string>
+    <string name="dexhack" translatable="false">DEXHACK :</string>
+    <string name="telegram_official" translatable="false">Telegram Official</string>
+    <string name="login" translatable="false">Login</string>
+    <string name="please_login" translatable="false">Please Login</string>
+    <string name="device_root" translatable="false">Device Root</string>
+    <string name="server_1" translatable="false">Server 1</string>
+    <string name="server_2" translatable="false">Server 2</string>
+    <string name="start_menu" translatable="false">Start Menu</string>
+    <string name="select_version_protection" translatable="false">Select Version Protection !</string>
+    <string name="protection" translatable="false">Protection</string>
+    <string name="change_device_id" translatable="false">Change Device ID</string>
+    <string name="reset" translatable="false">RESET</string>
+    <string name="disable" translatable="false">DISABLE</string>
+    <string name="enable" translatable="false">ENABLE</string>
+    <string name="importt" translatable="false">IMPORT</string>
+    <string name="export" translatable="false">EXPORT</string>
+    <string name="resett" translatable="false">RESET</string>
+    <string name="hide_overlay_esp" translatable="false">Hide Overlay ESP</string>
+    <string name="reset_guest" translatable="false">Reset Guest</string>
+    <string name="esp_settings" translatable="false">ESP Settings</string>
+    <string name="back_to_login_logout" translatable="false">Back to Login (Logout)</string>
+    <string name="please_wait" translatable="false">Please wait...</string>
+    <string name="loading" translatable="false">Loading....</string>
+    <string name="obb_32bit_taiwan" translatable="false">OBB 32Bit TAIWAN</string>
+    <string name="donwload_apk_taiwan" translatable="false">Donwload APK Taiwan</string>
+    <string name="donwload_apk_vietnam" translatable="false">Donwload APK Vietnam</string>
+    <string name="obb_32bit_vietnam" translatable="false">OBB 32Bit VIETNAM</string>
+    <string name="donwload_apk_korea" translatable="false">Donwload APK Korea</string>
+    <string name="obb_32bit_korea" translatable="false">OBB 32Bit KOREA</string>
+    <string name="donwload_apk_global" translatable="false">Donwload APK Global</string>
+    <string name="obb_32bit_global" translatable="false">OBB 32Bit GLOBAL</string>
+    <string name="donwload_32bit_version" translatable="false">Donwload 32Bit Version</string>
+    <string name="donwload_apk_taiwann" translatable="false">Donwload APK Taiwan</string>
+    <string name="obb_64bit_taiwann" translatable="false">OBB 64BIT TAIWAN</string>
+    <string name="donwload_apk_vietnamm" translatable="false">Donwload APK Vietnam</string>
+    <string name="obb_64bit_vietnamm" translatable="false">OBB 64BIT VIETNAM</string>
+    <string name="obb_64bit_korea" translatable="false">OBB 64BIT KOREA</string>
+    <string name="donwload_apk_globall" translatable="false">Donwload APK Global</string>
+    <string name="obb_64bit_globall" translatable="false">OBB 64BIT GLOBAL</string>
+    <string name="donwload_64bit_versionn" translatable="false">Donwload 64Bit Version</string>
+    <string name="donwload_apk_koreaa">Donwload APK Korea</string>
+    <string name="device_noroot">Device No Root</string>
+    <string name="StopMenu">Stop Menu</string>
+    <string name="StartMenu">Start Menu</string>
+    <string name="komtok">Service Already Running!</string>
+    <string name="ProtectionActiv">Protection Actived!</string>
+    <string name="ProtectionDeac">Protection Deactived!</string>
+</resources>

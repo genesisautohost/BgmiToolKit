@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+	android:paddingStart="10dp"
+	android:paddingEnd="10dp"
+	android:paddingBottom="20dp"
+    android:background="@drawable/background">
+
+	<LinearLayout
+		android:id="@+id/layoutroot"
+		android:layout_width="match_parent"
+		android:layout_height="40dp"
+		android:background="@drawable/header"
+		android:gravity="center"
+		android:orientation="horizontal">
+
+		<ImageView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:src="@drawable/baseline_gpp_good_24"/>
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="match_parent"
+			android:gravity="center"
+			android:layout_gravity="center"
+			android:text="Device Root"
+			android:layout_marginStart="5dp"
+			android:textColor="#000000"
+			android:fontFamily="@font/bold"/>
+
+	</LinearLayout>
+
+
+	<android.support.v7.widget.CardView
+		android:id="@+id/navbar"
+		android:layout_width="match_parent"
+		android:layout_height="60dp"
+		android:layout_alignParentBottom="true"
+		app:cardBackgroundColor="#CECECE"
+		app:cardCornerRadius="10dp">
+
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:background="@drawable/bottomnac"
+			android:weightSum="4">
+
+			<LinearLayout
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:layout_weight="1">
+
+				<LinearLayout
+					android:id="@+id/buttonhome"
+					android:layout_width="60dp"
+					android:gravity="center"
+					android:background="@drawable/buttonnav"
+					android:layout_height="wrap_content">
+
+					<ImageView
+						android:layout_width="30dp"
+						android:layout_height="50dp"
+						android:layout_gravity="center"
+						android:src="@drawable/baseline_home_24"
+						app:tint="#5394B8" />
+
+				</LinearLayout>
+
+
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:layout_weight="1">
+
+				<LinearLayout
+					android:id="@+id/buttonsetting"
+					android:layout_width="60dp"
+					android:gravity="center"
+					android:layout_height="wrap_content">
+
+					<ImageView
+						android:layout_width="30dp"
+						android:layout_height="50dp"
+						android:src="@drawable/baseline_settings_24"
+						app:tint="#A0A29C"
+						android:layout_gravity="center"/>
+
+				</LinearLayout>
+
+
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:layout_weight="1">
+
+				<LinearLayout
+					android:id="@+id/buttonuser"
+					android:layout_width="60dp"
+					android:gravity="center"
+					android:layout_height="wrap_content">
+
+					<ImageView
+						android:layout_width="30dp"
+						android:layout_height="50dp"
+						android:src="@drawable/baseline_person_24"
+						app:tint="#A0A29C"
+						android:layout_gravity="center"/>
+
+				</LinearLayout>
+
+
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:layout_weight="1">
+
+				<LinearLayout
+					android:id="@+id/buttondowload"
+					android:layout_width="60dp"
+					android:gravity="center"
+					android:layout_height="wrap_content">
+
+					<ImageView
+						android:layout_width="30dp"
+						android:layout_height="50dp"
+						android:src="@drawable/baseline_cloud_download_24"
+						app:tint="#A0A29C"
+						android:layout_gravity="center"/>
+
+				</LinearLayout>
+
+
+
+			</LinearLayout>
+
+
+
+
+		</LinearLayout>
+
+	</android.support.v7.widget.CardView>
+
+
+	<android.support.v4.view.ViewPager
+		android:id="@+id/viewpager"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:layout_below="@+id/layoutroot"
+		android:layout_marginTop="-1dp"
+		tools:ignore="UnknownId" />
+
+
+</RelativeLayout>
+
+

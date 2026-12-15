@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+	</style>
+	<style name="TextSizeToolbar" parent="@style/Base.TextAppearance.AppCompat.Title">
+		<item name="android:textSize">14sp</item>
+	</style>
+	<style name="TextSizeToolbar2" parent="@style/Base.TextAppearance.AppCompat.Title">
+		<item name="android:textSize">20sp</item>
+	</style>
+</resources>

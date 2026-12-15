@@ -1,0 +1,7 @@
+/buildbuild/
+.gradle/
+.androidide/
+local.properties
+*.apk
+*.zip
+src/main/obj/

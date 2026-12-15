@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/rootdonlot"
+    android:gravity="bottom"
+    android:layout_width="match_parent"
+    android:layout_height="1000dp">
+    
+    
+    <android.support.v7.widget.CardView 
+        android:orientation="vertical"
+        app:cardBackgroundColor="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="20dp">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:src="@drawable/gl"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center|top"/>
+
+    <android.support.v7.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="100dp"
+        app:cardBackgroundColor="@color/red"
+        app:cardCornerRadius="10dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+
+            <LinearLayout
+                android:id="@+id/yogkontol"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="20dp"
+                    android:src="@drawable/baseline_cloud_download_24"
+                    android:layout_gravity="center"/>
+
+            </LinearLayout>
+
+           
+
+            <LinearLayout
+                android:id="@+id/seeme"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_alignParentEnd="true"
+                android:gravity="end">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:src="@drawable/baseline_close_24"
+                    android:layout_gravity="end"
+                    android:padding="10dp"/>
+                
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="0%"
+                    android:id="@+id/persen"
+                    android:textStyle="italic"
+                    android:gravity="center"
+                    android:layout_marginEnd="30dp"
+                    android:fontFamily="@font/font"
+                    android:textColor="@color/white"/>
+
+            </LinearLayout>
+            
+            <LinearLayout
+                android:id="@+id/plera"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="10dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:layout_toLeftOf="@id/seeme"
+                android:layout_gravity="center_vertical"
+                android:layout_toRightOf="@+id/yogkontol">
+
+                -
+
+                <TextView
+                    android:id="@+id/donlot"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Donwload...."
+                    android:textSize="17sp"
+                    android:textColor="@color/white"
+                    android:fontFamily="@font/font"/>
+
+                <TextView
+                    android:id="@+id/embe"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0Mb"
+                    android:textStyle="italic"
+                    android:textColor="@color/white"/>
+
+
+                <ProgressBar
+                    android:id="@+id/donload_progress"
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"/>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </android.support.v7.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="200dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btnstartdon"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            app:cardCornerRadius="10dp"
+            android:layout_weight="1"
+            android:visibility="visible"
+            android:background="@drawable/buttonselect"
+            android:text="Start"
+            android:textColor="@drawable/btntext"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="10dp"/>
+
+
+
+        <Button
+            android:id="@+id/btncancel"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            app:cardCornerRadius="10dp"
+            android:enabled="false"
+            android:layout_weight="1"
+            android:background="@drawable/buttonselect"
+            android:text="Cancel"
+            android:textColor="@drawable/btntext"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="30dp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</android.support.v7.widget.CardView>
+
+</LinearLayout>

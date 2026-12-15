@@ -1,0 +1,2442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/navbaritems"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="15dp"
+                android:background="@drawable/bgmenuitem"
+                android:gravity="center"
+                android:weightSum="3">
+
+                <TextView
+                    android:id="@+id/menu_weapons"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="end"
+                    android:text="Weapons"
+                    android:textColor="#FF0000"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/menu_accessories"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Accessories"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/menu_vehicles"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="start"
+                    android:text="Other"
+                    android:textColor="#FFFFFFFF"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/menuweapons"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Ar Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isM416"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="M416"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isSCARL"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="SCAR-L"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isM762"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="M762"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isAUG"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="AUG"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isQBZ"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="QBZ"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isG36C"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="G36C"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isMK47"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="MK-47"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isM16A"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="M16A4"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isGROZA"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Groza"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isFAMAS"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="FAMAS"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isASM"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="ASM"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isAKM"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="AKM"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <ToggleButton
+                    android:id="@+id/isHoney"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Honey Badger"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Smg Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isMP5K"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="MP5K"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isUZI"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="UZI"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isUMP"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="UMP"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isTommyGun"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Tommy Gun"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isVector"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="VECTOR"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isBizon"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Bizon"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Machine Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isM249"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="M249"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isMG3"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="MG3"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isDP28"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="DP28"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Sniper Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isM24"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="M24"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isSKS"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="SKS"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isSLR"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="SLR"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isQBU"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="QBU"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isAWM"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="AWM"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isMK14"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="MK14"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isMK12"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="MK12"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isMINI14"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="MINI-14"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isKAR98K"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="KAR-98K"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isAMR"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="AMR"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isMosin"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Mosin"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isWin94"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Win-94"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Shotgun Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isS686"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="S686"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isS12K"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="S12K"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isS1897"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="S1897"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isDBS"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="DBS"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="5dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Pistol Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isR45"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="R45"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/is1895"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="R1895"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isP92"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="P92"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isP1911"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="P1911"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isP18C"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="P18C"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isSawwedOlf"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Sawed-Off"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isDeseartEangle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Desert Eaggle"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isFZ61"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Scorpion"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center|start"
+                    android:text="Pan Weapon"
+                    android:textColor="#ffffff"
+                    android:textSize="18sp" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isPan"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Pan"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+
+                    <ToggleButton
+                        android:id="@+id/isSickle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Sickle"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isCowubar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Cowbar"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="4"
+                    android:orientation="horizontal">
+
+
+                    <ToggleButton
+                        android:id="@+id/isCrossbow"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Crossbow"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isMachete"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Machete"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/menuaccesories"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Special "
+                    android:gravity="center|start"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isAirdrop"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Air-Drop"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isFlaregun"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Flare-Gun"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isCreate"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Create"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isGhilisuits"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Ghilie Suits"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isDropplane"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Drop-Plane"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Scopes "
+                    android:gravity="center|start"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isHolo"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Holo-Sight"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isCanted"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Canted-Sight"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isReddot"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Red-dot"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/is2x"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="2x"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/is3x"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="3x"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/is4x"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="4x"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/is6x"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="6x"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/is8x"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="8x"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Helmet "
+                    android:gravity="center|start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="15dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isHelmetlvl1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Helmet-lvl1"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isHelmetlvl2"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Helmet-lvl2"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isHelmetlvl3"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Helmet-lvl3"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Vest "
+                    android:gravity="center|start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="15dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isVestlvl1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Vest-lvl1"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isVestlvl2"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Vest-lvl2"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isVestlvl3"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Vest-lvl3"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Bags "
+                    android:gravity="center|start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="15dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isBaglvl1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Bags-lvl1"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isBaglvl2"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Bags-lvl2"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isBaglvl3"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Bags-lvl3"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ammo "
+                    android:gravity="center|start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="15dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/is556mm"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="5.56mm"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/is9mm"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="9mm"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isArrow"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Arrow"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/is762"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="7.62"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/is300mag"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="300mag"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/is45acp"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="45-ACP"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+
+                    <ToggleButton
+                        android:id="@+id/is12gueage"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="12-GUAGE"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Health "
+                    android:gravity="center|start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="15dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isBandage"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Bandage"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isMedkit"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Medkit"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isFirstAidkit"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="FirstAidkit"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="5dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isAdrenaline"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Adrenaline"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isEnergiDrink"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="EnergiDrink"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isPainkiller"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Painkiller"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Throwble "
+                    android:gravity="center|start"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="15dp"
+                    android:fontFamily="@font/bold"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+
+                    <ToggleButton
+                        android:id="@+id/isStung"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:layout_marginEnd="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Stung"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isGranade"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Granade"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+                    <ToggleButton
+                        android:id="@+id/isSmoke"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Smoke"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                    <ToggleButton
+                        android:id="@+id/isMolotov"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="4dp"
+                        android:layout_marginStart="4dp"
+                        android:layout_weight="1.5"
+                        android:background="@drawable/bg_tb_selector"
+                        android:fontFamily="@font/bold"
+                        android:text="Molotov"
+                        android:textColor="#000000"
+                        android:textOff="@null"
+                        android:textOn="@null" />
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/menuother"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:layout_marginStart="20dp"
+                    android:fontFamily="@font/bold"
+                    android:text="Other Items"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="1"
+                    android:orientation="horizontal"
+                    android:layout_height="wrap_content">
+
+                    <ToggleButton
+                        android:id="@+id/isToken"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Token"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:textOn="@null"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">
+
+                    <ToggleButton
+                        android:id="@+id/isFlashHiderAr"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Flash Hider Ar"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:textOn="@null"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isCompensator"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Ar Compensator"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:textOn="@null"
+                        android:layout_marginStart="5dp"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">
+
+                    <ToggleButton
+                        android:id="@+id/isSmg"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Compensator SMG"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isTactical"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Tactical Stock"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isDuckbill"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Duckbill"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:textOn="@null"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isFlashHiderSmg"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Flash Hider SMG"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isSuppressor"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Suppressor SMG"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isHalf"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Half Grip"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:layout_marginStart="5dp"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isChoke"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Choke"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isStock"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Stock Micro UZI"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isSniper"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Sniper Compensator"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isSubsniper"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Sub Sniper"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isSuppressorAr"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Suppressor Ar"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:textOn="@null"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isExQdSniper"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Ex.Qd.Sniper"
+                        android:layout_marginStart="5dp"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isQdSMG"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Qd.SMG"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isExSmg"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:text="Ex.SMG"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isQdSniper"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Qd.Sniper"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isExSniper"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Ex.Sniper"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:layout_marginStart="5dp"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isExAr"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Ex.Ar"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isExQdAr"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Ex.Qd.Ar"
+                        android:layout_marginStart="5dp"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isQdAr"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Qd.Ar"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isExQdSmg"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Ex.Qd.SMG"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:layout_marginStart="5dp"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isQuiver"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Quiver CrossBow"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isBulletloop"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Bullet Loop"
+                        android:textOn="@null"
+
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isThumbgrip"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Thumb Grip"
+                        android:textOn="@null"
+
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isLasetSight"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Laser Sight"
+                        android:textOn="@null"
+
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isAngledGrip"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Angled Grip"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isLightGrip"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Light Grip"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:layout_marginStart="5dp"
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isGascan"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Gas Can"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isFlashHider"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Flash Hider Snp"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+                        android:layout_marginStart="5dp"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:weightSum="2"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp"
+                    android:layout_height="wrap_content">>
+
+                    <ToggleButton
+                        android:id="@+id/isVerticalGrip"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="Vertical Grip"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                    <ToggleButton
+                        android:id="@+id/isCeekpad"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="CheekPad"
+                        android:layout_marginStart="5dp"
+                        android:textOn="@null"
+                        android:textColor="#000000"
+                        android:fontFamily="@font/bold"
+
+                        android:textOff="@null"
+                        android:background="@drawable/bg_tb_selector"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

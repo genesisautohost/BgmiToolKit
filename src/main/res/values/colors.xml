@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="red1">#A50A12</color>
+    <color name="red">#D20000</color>
+    <color name="orange">#EA6C3E</color>
+    <color name="on_color">#44EA3E</color>
+    <color name="off_color">#E0CECE</color>
+    <color name="icon_color">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+</resources>

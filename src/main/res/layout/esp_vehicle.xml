@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Dinosaurus"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isTirex"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Tirex"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isRaptor"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Raptor"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <ToggleButton
+                android:id="@+id/isPetrosaurus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1.5"
+                android:background="@drawable/bg_tb_selector"
+                android:fontFamily="@font/bold"
+                android:text="Petrosaurus"
+                android:textColor="#000000"
+                android:textOff="@null"
+                android:textOn="@null" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Vehicle"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isBuggy"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Buggy"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <ToggleButton
+                    android:id="@+id/ISUAZ"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="UAZ"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isDacia"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Dacia"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isTricke"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Trike"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <ToggleButton
+                    android:id="@+id/isBike"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Bike"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isJET"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="JET"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isBoat"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Boat"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <ToggleButton
+                    android:id="@+id/isBus"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Bus"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isMirado"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Mirado"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isScooter"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Scooter"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <ToggleButton
+                    android:id="@+id/isRonny"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Ronny"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isSnowbike"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Snowbike"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isSnowMobile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="SnowMobile"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <ToggleButton
+                    android:id="@+id/isTempo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Tempo"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isTruck"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="Truck"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isMonsterTruck"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="MonsterTruck"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isBRDM"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="BRDM"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <ToggleButton
+                    android:id="@+id/isLadaniva"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="LadaNiva"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isUtv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="UTV"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isAtv1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="ATV1"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+                <ToggleButton
+                    android:id="@+id/isMotorGlider"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="MotorGlider"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <ToggleButton
+                    android:id="@+id/isCoupeRB"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_tb_selector"
+                    android:fontFamily="@font/bold"
+                    android:text="CoupeRB"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

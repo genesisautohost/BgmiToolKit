@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="10dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/gradientred"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="20dp"
+                        android:layoutDirection="locale"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="ESP Settings"
+                            android:textSize="17dp"
+                            android:gravity="center"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="@font/font"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:layout_weight="4">
+
+                            <RelativeLayout
+                                android:id="@+id/importesp"
+                                android:layout_width="0dp"
+                                android:layout_weight="1.8"
+                                android:layout_marginStart="7dp"
+                                android:layout_marginEnd="7dp"
+
+                                android:orientation="horizontal"
+                                android:background="@drawable/leftclick"
+                                android:layout_height="50dp">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:fontFamily="@font/font"
+                                    android:gravity="center"
+                                    android:text="IMPORT"
+                                    android:textColor="#FFFFFF" />
+
+                            </RelativeLayout>
+
+                            <LinearLayout
+                                android:id="@+id/exportesp"
+                                android:layout_width="0dp"
+                                android:layout_weight="1.8"
+                                android:orientation="horizontal"
+                                android:background="@drawable/centerclick"
+                                android:layout_height="50dp">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:gravity="center"
+                                    android:text="EXPORT"
+                                    android:fontFamily="@font/font"
+                                    android:textColor="#ffffff"/>
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:id="@+id/resetesp"
+                                android:layout_width="0dp"
+                                android:layout_weight="1.8"
+                                android:layout_marginStart="7dp"
+                                android:layout_marginEnd="7dp"
+                                android:orientation="horizontal"
+                                android:background="@drawable/rightclick"
+                                android:layout_height="50dp">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:gravity="center"
+                                    android:text="RESET"
+                                    android:fontFamily="@font/font"
+                                    android:textColor="#ffffff"/>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="10dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/gradientred"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Hide Overlay ESP"
+                            android:textSize="17dp"
+                            android:gravity="center"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="@font/font"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="10dp"
+                            android:layout_weight="4">
+
+                            <android.support.v7.widget.CardView
+                                android:id="@+id/hideesp"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1.5"
+                                android:layout_marginEnd="10dp"
+                                app:cardCornerRadius="5dp"
+                                android:layout_marginStart="10dp"
+                                app:cardBackgroundColor="@color/white">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:gravity="center"
+                                    android:text="DISABLE"
+                                    android:fontFamily="@font/font"
+                                    android:textColor="#000000"/>
+
+                            </android.support.v7.widget.CardView>
+
+                            <android.support.v7.widget.CardView
+                                android:id="@+id/disablehideesp"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1.5"
+                                android:layout_marginEnd="10dp"
+                                app:cardCornerRadius="5dp"
+                                android:layout_marginStart="10dp"
+                                app:cardBackgroundColor="#38394B">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:gravity="center"
+                                    android:text="ENABLE"
+                                    android:fontFamily="@font/font"
+                                    android:textColor="#FFFFFF"/>
+
+                            </android.support.v7.widget.CardView>
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="10dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/gradientred"
+                    android:layout_marginBottom="10dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Reset Guest"
+                            android:textSize="17dp"
+                            android:gravity="center"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="@font/font"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="15dp"
+                            android:layout_marginBottom="15dp"
+                            android:layout_weight="4">
+
+                            <android.support.v7.widget.CardView
+                                android:id="@+id/resetguest"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1.5"
+                                android:layout_marginEnd="10dp"
+                                app:cardCornerRadius="5dp"
+                                android:layout_marginStart="10dp"
+                                app:cardBackgroundColor="@color/white">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:gravity="center"
+                                    android:text="RESET"
+                                    android:fontFamily="@font/font"
+                                    android:textColor="#000000"/>
+
+                            </android.support.v7.widget.CardView>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/changedevice"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_weight="1.5"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                app:cardCornerRadius="5dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/gradientred">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="Change Device ID"
+                    android:fontFamily="@font/font"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="10dp"
+                app:cardCornerRadius="5dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/buttonnav">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layoutDirection="locale"
+                    android:layout_weight="2">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:layout_weight="4">
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:src="@drawable/baseline_logout_24"/>
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="7"
+                        android:layout_marginEnd="70dp"
+                        app:cardCornerRadius="5dp"
+                        android:layout_marginStart="10dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:text="Back to Login (Logout)"
+                            android:textSize="17sp"
+                            android:fontFamily="@font/font"
+                            android:textColor="#FFFFFF"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

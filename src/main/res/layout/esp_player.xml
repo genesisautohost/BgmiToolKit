@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            
+                        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Memory-Protection"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+                
+                        <ToggleButton
+			    android:id="@+id/LobbyBypaas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="7dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tb_selector"
+                android:fontFamily="@font/bold"
+                android:text="LOGO BYPASS"
+                android:textColor="#000000"
+                android:textOff="@null"
+                android:textOn="@null" />
+                
+			<TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="APPLY ON LOGIN PAGE"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+			
+			<ToggleButton
+                android:id="@+id/LogoBypassv2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="7dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tb_selector"
+                android:fontFamily="@font/bold"
+                android:text="LOGO BYPASS-V2"
+                android:textColor="#000000"
+                android:textOff="@null"
+                android:textOn="@null" />
+			
+			<TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="LOBBY BYPASS APPLY ON LOBBY"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+			
+			<ToggleButton
+                android:id="@+id/LogoBypass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="7dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="7dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tb_selector"
+                android:fontFamily="@font/bold"
+                android:text="LOBBY BYPASS"
+                android:textColor="#000000"
+                android:textOff="@null"
+                android:textOn="@null" />
+				
+			
+			
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESP Activition"
+                android:gravity="center|start"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/bold"
+                android:textSize="18sp"
+                android:textColor="#ffffff"/>
+
+            <ToggleButton
+                android:id="@+id/startesp"
+                android:layout_width="match_parent"
+                android:text="Enable ESP"
+                android:fontFamily="@font/bold"
+                android:layout_marginBottom="10dp"
+                android:textColor="#000000"
+                android:textOn="@null"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/bg_tb_selector"
+                android:textOff="@null"
+                android:layout_height="wrap_content"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FPS "
+                    android:gravity="center|start"
+                    android:layout_marginStart="35dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+                <SeekBar
+                    android:layout_width="match_parent"
+                    android:layout_marginEnd="10dp"
+                    android:id="@+id/fpssekbar"
+                    android:progress="60"
+                    android:progressTint="#FF0000"
+                    android:max="120"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESP Information "
+                android:gravity="center|start"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/bold"
+                android:textSize="18sp"
+                android:textColor="#ffffff"/>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="3">
+
+                <ToggleButton
+                    android:id="@+id/isHealth"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Health"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/isName"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Name"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/isDistance"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Distance"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:fontFamily="@font/bold"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_weight="2">
+
+
+                <ToggleButton
+                    android:id="@+id/isWeaponText"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Weapon Text"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/isWeaponIcon"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Weapon Image"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESP Radar "
+                android:gravity="center|start"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/bold"
+                android:textSize="18sp"
+                android:textColor="#ffffff"/>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_weight="3">
+
+                <ToggleButton
+                    android:id="@+id/isBox"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Box"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/isLine"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Line"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/isSkele"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Skeleton"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:fontFamily="@font/bold"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+
+            <ToggleButton
+                android:id="@+id/isHead"
+                android:layout_width="match_parent"
+                android:text="Head"
+                android:fontFamily="@font/bold"
+                android:layout_marginBottom="10dp"
+                android:textColor="#000000"
+                android:textOn="@null"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/bg_tb_selector"
+                android:textOff="@null"
+                android:layout_height="wrap_content"/>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESP Warning "
+                android:gravity="center|start"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/bold"
+                android:textSize="18sp"
+                android:textColor="#ffffff"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_weight="2">
+
+
+                <ToggleButton
+                    android:id="@+id/isAlert"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Alert 360"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_height="wrap_content"/>
+
+                <ToggleButton
+                    android:id="@+id/isWarning"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:text="Warning Granade"
+                    android:fontFamily="@font/bold"
+                    android:textColor="#000000"
+                    android:textOn="@null"
+                    android:layout_marginEnd="4dp"
+                    android:background="@drawable/bg_tb_selector"
+                    android:textOff="@null"
+                    android:layout_marginBottom="10dp"
+                    android:layout_height="wrap_content"/>
+
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

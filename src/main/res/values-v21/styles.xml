@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:colorPrimary">#000000</item>
+        <item name="android:colorPrimaryDark">#000000</item>
+        <item name="android:colorAccent">@color/colorAccent</item>
+        <item name="android:navigationBarColor">?android:colorPrimary</item>
+	</style>
+	<style name="TextSizeToolbar" parent="@style/Base.TextAppearance.AppCompat.Title">
+		<item name="android:textSize">14sp</item>
+	</style>
+	<style name="TextSizeToolbar2" parent="@style/Base.TextAppearance.AppCompat.Title">
+		<item name="android:textSize">20sp</item>
+	</style>
+	<style name="SlidingDialogAnimation">
+		<item name="android:windowEnterAnimation">@anim/zoom_in</item>
+		<item name="android:windowExitAnimation">@anim/zoom_out</item>
+	</style>
+    <style name="DownloadDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/bottom_to_top</item>
+        <item name="android:windowExitAnimation">@anim/top_to_bottom</item>
+	</style>
+</resources>

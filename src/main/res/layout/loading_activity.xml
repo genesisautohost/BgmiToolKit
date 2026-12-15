@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:id="@+id/reralert"
+    app:cardCornerRadius="10dp"
+    app:cardBackgroundColor="#ffffff"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingBottom="20dp"
+        android:paddingTop="20dp"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:src="@drawable/icondex"
+            android:layout_height="100dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Please wait..."
+            android:textColor="#ff000000"
+            android:fontFamily="@font/bold"
+            android:textSize="18sp"
+            android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+
+</android.support.v7.widget.CardView>

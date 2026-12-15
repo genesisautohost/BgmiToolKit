@@ -1,0 +1,1087 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Line Pos"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/isTopLine"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituron"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center"
+                    android:text="TOP"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isCenterLine"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="CENTER"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <TextView
+                    android:id="@+id/isBottomLine"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="BOTTOM"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Box Display"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/isStokeBox"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituron"
+                    android:fontFamily="@font/bold"
+                    android:text="STROKE"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isFilledBox"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="FILLED"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isLBox"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="L STROKE"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isLFilled"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="L FILLED"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Health Display Type"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/isThick"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituron"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center"
+                    android:text="THICK"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isThint"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="THINT"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Alert Display Type"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/isAlertSquare"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituron"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center"
+                    android:text="SQUARE"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isAlertCircle"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="CIRCLE"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Item Display Adjustment"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/isText"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituron"
+                    android:fontFamily="@font/bold"
+                    android:text="TEXT"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <TextView
+                    android:id="@+id/isIcon"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="ICON"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isBothItem"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="BOTH"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Enemy Count Adjustment"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_weight="4"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:id="@+id/isIconCount"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituron"
+                    android:fontFamily="@font/bold"
+                    android:gravity="center"
+                    android:text="ICON"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+                <TextView
+                    android:id="@+id/isLinearCount"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="LINEAR"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <TextView
+                    android:id="@+id/isGraphicCount"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="GRAPHIC"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+                <TextView
+                    android:id="@+id/isGraphicCountv2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:gravity="center"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bgfituroff"
+                    android:fontFamily="@font/bold"
+                    android:text="FILLED"
+                    android:textColor="#000000"
+                    android:textOff="@null"
+                    android:textOn="@null" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/bold"
+                android:gravity="center|start"
+                android:text="Display Thicness Adjustment"
+                android:textColor="#ffffff"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="25dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center|start"
+                android:text="Line Thicness"
+                android:fontFamily="@font/font"
+                android:textColor="#ffffff"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:weightSum="10"
+                android:orientation="horizontal">
+
+                <SeekBar
+                    android:id="@+id/isLineThick"
+                    android:layout_width="0dp"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_weight="8.5"
+                    android:progress="1"
+                    android:min="0"
+                    android:max="5"
+                    android:progressDrawable="@drawable/bg_test"
+                    android:thumb="@drawable/baseline_double_arrow_24"
+                    android:splitTrack="false"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="10dp"/>
+
+                <TextView
+                    android:id="@+id/intLinethicnes"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:layout_height="wrap_content"
+                    android:text="1"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/intergeraimbot"
+                    android:gravity="center"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+            </LinearLayout>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="25dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center|start"
+                android:text="Skeleton Thicness"
+                android:fontFamily="@font/font"
+                android:textColor="#ffffff"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:weightSum="10"
+                android:orientation="horizontal">
+
+                <SeekBar
+                    android:id="@+id/iskeletonthicnes"
+                    android:layout_width="0dp"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_weight="8.5"
+                    android:progress="1"
+                    android:max="5"
+                    android:progressDrawable="@drawable/bg_test"
+                    android:thumb="@drawable/baseline_double_arrow_24"
+                    android:splitTrack="false"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="10dp"/>
+
+                <TextView
+                    android:id="@+id/intSkeletonthicnes"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:layout_height="wrap_content"
+                    android:text="1"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/intergeraimbot"
+                    android:gravity="center"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+
+            </LinearLayout>
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="25dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center|start"
+                android:text="Box Thicness"
+                android:fontFamily="@font/font"
+                android:textColor="#ffffff"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:weightSum="10"
+                android:orientation="horizontal">
+
+                <SeekBar
+                    android:id="@+id/isBoxThicnes"
+                    android:layout_width="0dp"
+                    android:layout_height="24dp"
+                    android:layout_marginStart="25dp"
+                    android:layout_weight="8.5"
+                    android:progress="1"
+                    android:max="5"
+                    android:progressDrawable="@drawable/bg_test"
+                    android:thumb="@drawable/baseline_double_arrow_24"
+                    android:splitTrack="false"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="10dp"/>
+
+                <TextView
+                    android:id="@+id/intBoxthicnes"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:layout_height="wrap_content"
+                    android:text="1"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/intergeraimbot"
+                    android:gravity="center"
+                    android:textSize="18sp"
+                    android:textColor="#ffffff"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bgfituroff"
+                android:weightSum="5">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:id="@+id/colorLinePicker"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/colorpick"
+                        android:padding="10dp"/>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="0.5">
+
+                    <android.support.v7.widget.CardView
+                        android:layout_width="2dp"
+                        android:layout_height="match_parent"
+                        app:cardCornerRadius="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        app:cardBackgroundColor="@color/red"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="2">
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Line Color"
+                        android:fontFamily="@font/bold"
+                        android:gravity="center"
+                        android:textColor="#000000"/>
+
+                </LinearLayout>
+
+
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:id="@+id/lay_line_pick"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="10dp">
+
+                <com.flask.colorpicker.ColorPickerView
+                    android:id="@+id/color_line_picker"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_alignParentLeft="true"
+                    app:alphaSlider="true"
+                    app:alphaSliderView="@+id/v_alpha_slider"
+                    app:density="12"
+                    app:lightnessSlider="true"
+                    app:lightnessSliderView="@+id/v_lightness_slider"
+                    app:wheelType="CIRCLE" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_toRightOf="@+id/color_line_picker"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Light"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.LightnessSlider
+                        android:id="@+id/v_lightness_slider"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Alpha"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.AlphaSlider
+                        android:id="@+id/v_alpha_slider"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+                    
+                </LinearLayout>
+
+               
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bgfituroff"
+                android:weightSum="5">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:id="@+id/btn_box_pick"
+                    android:layout_height="50dp"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/colorpick"
+                        android:padding="10dp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="0.5"
+                    android:gravity="center|start">
+
+                    <android.support.v7.widget.CardView
+                        android:layout_width="2dp"
+                        android:layout_height="match_parent"
+                        app:cardCornerRadius="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        app:cardBackgroundColor="@color/red"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Box Color"
+                        android:fontFamily="@font/bold"
+                        android:gravity="center"
+                        android:textColor="#000000"/>
+
+                </LinearLayout>
+
+
+
+
+
+            </LinearLayout>
+            
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:id="@+id/lay_box_pick"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="10dp">
+
+                <com.flask.colorpicker.ColorPickerView
+                    android:id="@+id/color_box_picker"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_alignParentLeft="true"
+                    app:alphaSlider="true"
+                    app:alphaSliderView="@+id/v_alpha_slider1"
+                    app:density="12"
+                    app:lightnessSlider="true"
+                    app:lightnessSliderView="@+id/v_lightness_slider1"
+                    app:wheelType="CIRCLE" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_toRightOf="@+id/color_box_picker"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Light"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.LightnessSlider
+                        android:id="@+id/v_lightness_slider1"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Alpha"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.AlphaSlider
+                        android:id="@+id/v_alpha_slider1"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                </LinearLayout>
+
+
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bgfituroff"
+                android:weightSum="5">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:id="@+id/btn_skel_pick"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/colorpick"
+                        android:padding="10dp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="0.5"
+                    android:gravity="center|start">
+
+                    <android.support.v7.widget.CardView
+                        android:layout_width="2dp"
+                        android:layout_height="match_parent"
+                        app:cardCornerRadius="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        app:cardBackgroundColor="@color/red"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Skeleton Color"
+                        android:fontFamily="@font/bold"
+                        android:gravity="center"
+                        android:textColor="#000000"/>
+
+                </LinearLayout>
+
+
+
+            </LinearLayout>
+            
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:id="@+id/lay_skel_pick"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="10dp">
+
+                <com.flask.colorpicker.ColorPickerView
+                    android:id="@+id/color_skel_picker"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_alignParentLeft="true"
+                    app:alphaSlider="true"
+                    app:alphaSliderView="@+id/v_alpha_slider2"
+                    app:density="12"
+                    app:lightnessSlider="true"
+                    app:lightnessSliderView="@+id/v_lightness_slider2"
+                    app:wheelType="CIRCLE" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_toRightOf="@+id/color_skel_picker"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Light"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.LightnessSlider
+                        android:id="@+id/v_lightness_slider2"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Alpha"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.AlphaSlider
+                        android:id="@+id/v_alpha_slider2"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                </LinearLayout>
+
+
+
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bgfituroff"
+                android:weightSum="5">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:id="@+id/btn_head_pick"
+                    android:layout_height="50dp"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/colorpick"
+                        android:padding="10dp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="0.5"
+                    android:gravity="center|start">
+
+                    <android.support.v7.widget.CardView
+                        android:layout_width="2dp"
+                        android:layout_height="match_parent"
+                        app:cardCornerRadius="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        app:cardBackgroundColor="@color/red"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="2">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Head Color"
+                        android:fontFamily="@font/bold"
+                        android:gravity="center"
+                        android:textColor="#000000"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+            
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:id="@+id/lay_head_pick"
+                android:visibility="gone"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="10dp">
+
+                <com.flask.colorpicker.ColorPickerView
+                    android:id="@+id/color_head_picker"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_alignParentLeft="true"
+                    app:alphaSlider="true"
+                    app:alphaSliderView="@+id/v_alpha_slider3"
+                    app:density="12"
+                    app:lightnessSlider="true"
+                    app:lightnessSliderView="@+id/v_lightness_slider3"
+                    app:wheelType="CIRCLE" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_toRightOf="@+id/color_head_picker"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Light"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.LightnessSlider
+                        android:id="@+id/v_lightness_slider3"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="left"
+                        android:text="Alpha"
+                        android:textAlignment="gravity"
+                        android:textColor="#FFFFFF"
+                        android:textSize="10dp"
+                        tools:ignore="HardcodedText" />
+
+                    <com.flask.colorpicker.slider.AlphaSlider
+                        android:id="@+id/v_alpha_slider3"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp" />
+
+                </LinearLayout>
+
+
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
